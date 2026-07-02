@@ -1,0 +1,17 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif !important;
+}
+
+header img{
+    width: 100%;
+}
+
+.carousel-item img{
+    height: 40rem;
+    object-fit: cover;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-around;
+}
